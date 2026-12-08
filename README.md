@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # Water Quality Prediction and Analysis
 
 A reproducible educational machine-learning project that classifies the supplied water-quality dataset labels using nine measurements. The project includes an executed Jupyter notebook, evaluated scikit-learn pipelines, a reusable prediction function, model artifacts, visualizations, and a presentation prepared from the official VOIS template.
