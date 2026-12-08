@@ -1,0 +1,18 @@
+{
+  "true_dataset_label": 1,
+  "measurements": {
+    "ph": null,
+    "Hardness": 188.74356245264704,
+    "Solids": 19037.46263750908,
+    "Chloramines": 6.034236063601062,
+    "Sulfate": null,
+    "Conductivity": 388.0658567405991,
+    "Organic_carbon": 15.149068262969251,
+    "Trihalomethanes": 78.4994180330055,
+    "Turbidity": 2.72365054009649
+  },
+  "predicted_class": 0,
+  "interpretation": "Non-potable label predicted",
+  "potable_probability": 0.3928381202114149,
+  "disclaimer": "Educational model output only. This prediction is not laboratory evidence and must not be used to establish that water is safe to drink. Use qualified laboratory testing and applicable public-health guidance."
+}
