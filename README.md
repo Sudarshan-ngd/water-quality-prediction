@@ -1,6 +1,6 @@
 # Water Quality Prediction and Analysis
 
-A reproducible educational machine-learning project that classifies the supplied water-quality dataset labels using nine measurements. The project includes an executed Jupyter notebook, evaluated scikit-learn pipelines, a reusable prediction function, model artifacts, visualizations, and a presentation prepared from the official VOIS template.
+A reproducible educational machine-learning project that classifies the supplied water-quality dataset labels using nine measurements. The project includes an executed Jupyter notebook, evaluated scikit-learn pipelines, a reusable prediction function, model artifacts, and visualizations. The slide deck is maintained separately from this repository.
 
 **GitHub repository:** https://github.com/Sudarshan-ngd/water-quality-prediction
 
@@ -92,8 +92,6 @@ The function can also be imported from Python and accepts None for unavailable n
     │   ├── model_comparison.csv
     │   ├── random_forest_feature_importance.csv
     │   └── sample_prediction.json
-    ├── presentation/
-    │   └── VOIS_Major_Project_WaterQualityPrediction.pptx
     ├── src/
     │   └── predict.py
     ├── .gitignore
