@@ -77,8 +77,6 @@ The function can also be imported from Python and accepts None for unavailable n
 ## Project structure
 
     water-quality-prediction/
-    ├── assets/
-    │   └── course-certificate.png
     ├── data/
     │   ├── README.md
     │   └── water_potability.csv
